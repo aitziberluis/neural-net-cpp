@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.obj
+neural_net
+build/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
